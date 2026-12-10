@@ -15,7 +15,7 @@ Or visit the **[Latest Release](../../releases/tag/latest)** page.
 ## 🚀 Key Features
 
 - **Automated SMS Parsing**: Reads incoming and historical bank SMS notifications to detect debits, credits, account numbers, and merchant names.
-- **Unified Persistent Signing Key**: Built and signed with a persistent keystore so that all future app releases update seamlessly over your existing installation without losing local data.
+- **Unified Persistent Signing Key**: Built and signed with a persistent keystore (`debug.keystore.base64` in this repo) so future GitHub-built releases update over existing installs without losing local data.
 - **Instant Permission Handling**: Prompts for SMS and Notification permissions on first launch and includes a dashboard action banner if permissions need to be granted.
 - **Custom Categories & Rules**: Add custom category rules that automatically organize your transactions.
 - **Rich Notifications**: Interactive custom notification layouts for real-time transaction alerts.
